@@ -18,7 +18,7 @@ namespace QuantityMeasurementAppModelLayer.Entity
         public double ResultValue { get; set; }
 
         public string ResultUnit { get; set; }
-        public DateTime CreatedAt { get; set; } = DateTime.Now;
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
         public int UserId { get; set; }
     }

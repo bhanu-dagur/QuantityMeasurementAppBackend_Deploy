@@ -42,9 +42,8 @@ namespace QuantityMeasurementAppBusinessLayer.Services
             Quantity quantity = new Quantity(q.Value, unit);
 
             QuantityDTO res = quantity.ConvertTo(targetUnit);
-            if(!string.IsNullOrEmpty(userId))
-            await AddToHistory(q, null, res, "Conversion",userId);
-
+            // if(!string.IsNullOrEmpty(userId))
+            // await AddToHistory(q, null, res, "Conversion",userId);
             return res;
         }
 
