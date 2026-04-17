@@ -25,7 +25,7 @@ public class AuthController : ControllerBase
         {
             return StatusCode(500,new {mesage=ex.Message,
             inner=ex.InnerException?.Message});
-        }
+        } 
     }
     [HttpPost("login")]
     public async Task<IActionResult> Login([FromBody] LoginDTO loginDTO)

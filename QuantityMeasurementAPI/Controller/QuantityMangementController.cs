@@ -7,7 +7,6 @@ using System.Security.Claims;
 using System.IdentityModel.Tokens.Jwt;
 using System.Net.Http.Headers;
 
-
 namespace QuantityMeasurementAPI.Controller;
 
 [Route("api/quantity")]

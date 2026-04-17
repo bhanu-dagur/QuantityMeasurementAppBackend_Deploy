@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\QuantityMeasurementAppRepositoryLayer\QuantityMeasurementAppRepositoryLayer.csproj" />
+    <ProjectReference Include="..\QuantityMeasurementAppModelLayer\QuantityMeasurementAppModelLayer.csproj" />
   </ItemGroup>
 
   <ItemGroup>
