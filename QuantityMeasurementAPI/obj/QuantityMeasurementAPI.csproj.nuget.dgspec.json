@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj": {}
+    "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj": {
+    "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj",
+        "projectUniqueName": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj",
         "projectName": "QuantityMeasurementAPI",
-        "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj",
+        "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\QuantityMeasurementAPI.csproj",
         "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\obj\\",
+        "outputPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,14 +32,14 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj"
               },
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
               },
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj"
               }
             }
           }
@@ -120,7 +120,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.107/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -538,14 +538,14 @@
         }
       }
     },
-    "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj": {
+    "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj",
+        "projectUniqueName": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj",
         "projectName": "QuantityMeasurementAppBusinessLayer",
-        "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj",
+        "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\QuantityMeasurementAppBusinessLayer.csproj",
         "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\obj\\",
+        "outputPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppBusinessLayer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -566,11 +566,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
               },
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj"
               }
             }
           }
@@ -612,7 +612,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.107/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -890,14 +890,14 @@
         }
       }
     },
-    "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
+    "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj",
+        "projectUniqueName": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj",
         "projectName": "QuantityMeasurementAppModelLayer",
-        "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj",
+        "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj",
         "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\obj\\",
+        "outputPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -951,7 +951,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.107/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1229,14 +1229,14 @@
         }
       }
     },
-    "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
+    "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj",
+        "projectUniqueName": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj",
         "projectName": "QuantityMeasurementAppRepositoryLayer",
-        "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj",
+        "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\QuantityMeasurementAppRepositoryLayer.csproj",
         "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\obj\\",
+        "outputPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppRepositoryLayer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1257,8 +1257,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
-                "projectPath": "C:\\Users\\dell\\OneDrive\\Desktop\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
+              "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj": {
+                "projectPath": "D:\\User\\Projects\\QMA\\QuantityMeasurementApp_Backend_Deploy\\QuantityMeasurementAppModelLayer\\QuantityMeasurementAppModelLayer.csproj"
               }
             }
           }
@@ -1336,7 +1336,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.107/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
